@@ -77,11 +77,4 @@ Securevault-pro/
 - docs/05_Usuario.md
 - docs/06_Checklist_Avance1.md
 
-## Plan sugerido de 7 dias
-- Dia 1: estructura y worker base
-- Dia 2: compose y flujo login -> secreto
-- Dia 3: pipeline DevSecOps
-- Dia 4: diagramas + threat modeling
-- Dia 5: documentacion
-- Dia 6: escaneos y hardening
-- Dia 7: informe PDF final
+
